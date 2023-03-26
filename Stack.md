@@ -1,3 +1,6 @@
+### bundler
+https://www.honeybadger.io/blog/rbenv-rubygems-bundler-path/
+
 ### puma
 
 https://github.com/puma/puma/blob/master/docs/architecture.md
