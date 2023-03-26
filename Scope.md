@@ -22,3 +22,10 @@ User.where("name = ? OR email = ?", name, email)
     where("name = ?", name) #with_friend와 함께 사용시 AmbiguousColumn 에러!
   }
 ```
+
+부가적으로, 전자의 구문은 인자가 배열인 경우에도 코드를 수정할 필요 없이 알아서 잘 처리해준다.
+
+```ruby
+User.where(name: "abc") # where name = 'abc'
+User.where(name: ["abc", "def"]) # where name in ('abc', 'def')
+```
