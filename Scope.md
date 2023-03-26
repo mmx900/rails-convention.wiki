@@ -19,7 +19,7 @@ User.where("name = ? OR email = ?", name, email)
     # ...
   }
   scope :name, ->(name) {
-    where("name = ?", name) #with_friend와 함께 사용시 AmbiguousColumn 에러!
+    where("name = ?", name) # with_friend와 함께 사용시 AmbiguousColumn 에러!
   }
 ```
 
