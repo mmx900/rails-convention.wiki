@@ -23,9 +23,12 @@ User.where("name = ? OR email = ?", name, email)
   }
 ```
 
-부가적으로, 전자의 구문은 인자가 배열인 경우에도 코드를 수정할 필요 없이 알아서 잘 처리해준다.
+부가적으로, 전자의 구문은 인자가 배열인 경우에도 코드를 수정할 필요 없이 알아서 잘 처리해준다. 보통은 단일 값이 들어올지 복수 값이 들어올지 명확하므로, 이 또한 scope 구현시 특히 유용하다.
 
 ```ruby
-User.where(name: "abc") # where name = 'abc'
-User.where(name: ["abc", "def"]) # where name in ('abc', 'def')
+value = "abc"
+User.where(name: value) # where name = 'abc'
+
+value = ["abc", "def"]
+User.where(name: value) # where name in ('abc', 'def')
 ```
