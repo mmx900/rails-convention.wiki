@@ -8,12 +8,12 @@ Welcome to the rails-convention wiki!
 
 ### Rails 7
 
-* https://github.com/discourse/discourse
+* https://github.com/discourse/discourse (ember)
 
 ### Rails 6
 
-* https://github.com/mastodon/mastodon
-* https://gitlab.com/gitlab-org/gitlab
+* https://github.com/mastodon/mastodon (react)
+* https://gitlab.com/gitlab-org/gitlab (vue / tiptap)
 
 ### 그밖에
 
