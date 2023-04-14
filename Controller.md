@@ -11,6 +11,8 @@ index, new, create를 제외하고는 멤버에 대한 작업으로 간주되기
 `set_user` 에서는 `@user`를 설정한다. 예외 처리는 경우에 따라 다른데, 특별한 이유가 없다면 처리를 하지 않음으로써 RecordNotFound 오류를 통해 자연스럽게 404 오류와 관련 페이지가 표시되게끔 한다.
 
 ```ruby
+  private
+
   def set_user
     @user = User.find(params[:id])
   end
