@@ -1,1 +1,1 @@
-https://blog.naver.com/nina1984/222747291410
+https://www.osohq.com/post/why-authorization-is-hard
