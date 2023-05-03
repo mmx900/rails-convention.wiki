@@ -8,4 +8,4 @@
 
 '어떤 상태 이전'과 같은 조회를 할 때는 숫자가 편리함을 줄 수 있지만, 매번 추가/제거시 마이그레이션이 잘 된다는 전제가 필요하다.
 
-[참고](https://book.interpark.com/product/BookDisplay.do?_method=Detail&sc.shopNo=0000400000&dispNo=&sc.prdNo=356724657&sc.saNo=002001016&bkid1=category&bkid2=ct028016&bkid3=a1&bkid4=001)
+[참고](https://stackoverflow.com/questions/14911977/best-way-to-store-enum-value-in-activerecord-and-convert-to-string-for-display)
