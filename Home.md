@@ -18,3 +18,9 @@ Welcome to the rails-convention wiki!
 ### 그밖에
 
 * https://github.com/asyraffff/Open-Source-Ruby-and-Rails-Apps
+
+### 생각해 볼 주제들
+
+* Service Object Pattern
+  * https://www.honeybadger.io/blog/refactor-ruby-rails-service-object/
+  * https://intersect.whitefusion.io/the-art-of-code/why-service-objects-are-an-anti-pattern
