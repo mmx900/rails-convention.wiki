@@ -4,3 +4,10 @@
 User.reset_column_information # 대상 모델명이 User인 경우
 ```
 
+PostgreSQL 등 시퀀스를 ID로 사용하는 DB이면서, ID를 여러 이유로 마이그레이션(혹은 DB 작업)에서 직접 지정하게 되면, ID의 기본값인 nextval()이 호출되지 않아 충돌이 발생하게 된다. 이때는 reset_pk_sequence!를 이어서 넣어준다. [참고](https://www.rubyinrails.com/2019/07/12/postgres-reset-sequence-to-max-id-in-rails/)
+
+```ruby
+User.create id: 1, name: "User One"
+User.create id: 2, name: "User Two"
+ActiveRecord::Base.connection.reset_pk_sequence!("users")
+```
