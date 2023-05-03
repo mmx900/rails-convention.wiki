@@ -26,6 +26,8 @@ Welcome to the rails-convention wiki!
 
 ### 생각해 볼 주제들
 
+* Naming
+  * https://stackoverflow.com/questions/18495000/singular-or-plural-scope-names-in-rails
 * Service Object Pattern
   * https://www.honeybadger.io/blog/refactor-ruby-rails-service-object/
   * https://intersect.whitefusion.io/the-art-of-code/why-service-objects-are-an-anti-pattern
