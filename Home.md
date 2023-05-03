@@ -21,6 +21,7 @@ Welcome to the rails-convention wiki!
 
 ### 가이드들
 
+* https://stackoverflow.com/questions/45295646/when-are-symbols-used-in-rails
 * https://world.hey.com/dhh/modern-web-apps-without-javascript-bundling-or-transpiling-a20f2755
 * https://www.bearer.com/blog/how-to-build-modals-with-hotwire-turbo-frames-stimulusjs
 
