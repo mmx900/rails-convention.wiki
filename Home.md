@@ -17,6 +17,7 @@ Welcome to the rails-convention wiki!
 
 ### 그밖에
 
+* https://world.hey.com/dhh/modern-web-apps-without-javascript-bundling-or-transpiling-a20f2755
 * https://github.com/asyraffff/Open-Source-Ruby-and-Rails-Apps
 
 ### 생각해 볼 주제들
