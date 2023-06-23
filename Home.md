@@ -9,11 +9,11 @@ Welcome to the rails-convention wiki!
 ### Rails 7
 
 * https://github.com/discourse/discourse (js, ember)
+* https://gitlab.com/gitlab-org/gitlab (js, vue, tiptap)
 
 ### Rails 6
 
 * https://github.com/mastodon/mastodon (js, react)
-* https://gitlab.com/gitlab-org/gitlab (js, vue, tiptap)
 
 ### 그밖에
 
