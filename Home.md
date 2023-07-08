@@ -1,4 +1,4 @@
-Welcome to the rails-convention wiki!
+# 위키는 더이상 사용하지 않습니다. 저장소에 올라온 MD 파일들을 참고해주세요.
 
 ## 참고 문서
 
